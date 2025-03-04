@@ -1,8 +1,8 @@
 import Image from "next/image"
 
 const projects = [
-  { id: 1, title: "Amazon-Flipkart Discount Tracker", description: "A web scraper that tracks the discount % on amazon and dlipkart websites." },
-  { id: 2, title: "Dynamic Pathfinder", description: "Implemented dijkstras algorithm." },
+  { id: 1, title: "Amazon-Flipkart Discount Tracker", description: "A web scraper that tracks the discount percentage on amazon and dlipkart websites." },
+  { id: 2, title: "Dynamic Pathfinder", description: "Implemented Dijkstra's algorithm, to optimize the searching of the shortest path in between two nodes." },
   { id: 3, title: "AI Chatbot", description: "a chatbot based of gemini api, tesorflow hub, pinecone and streamlit." },
 ]
 

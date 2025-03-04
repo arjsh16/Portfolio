@@ -5,7 +5,7 @@ export default function Hero() {
     <section className="bg-gray-100 py-20">
       <div className="container mx-auto text-center">
         <Image
-          src="/placeholder.svg?height=150&width=150"
+          src="components\Portfolio_Pic.jpg"
           alt="Your Name"
           width={150}
           height={150}

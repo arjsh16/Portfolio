@@ -12,7 +12,7 @@ export default function Contact() {
           </div>
           <div className="mb-4">
             <label htmlFor="email" className="block mb-2">
-              abc@example.com
+              E-Mail
             </label>
             <input type="email" id="email" name="email" className="w-full p-2 border rounded" required />
           </div>
