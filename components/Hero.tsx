@@ -1,11 +1,12 @@
 import Image from "next/image"
+import portfolioPic from "/components/Portfolio_Pic.jpg";
 
 export default function Hero() {
   return (
     <section className="bg-gray-100 py-20">
       <div className="container mx-auto text-center">
         <Image
-          src="/components/Portfolio_Pic.jpg"
+          src={portfolioPic}
           alt="Arjun Sharma"
           width={150}
           height={150}
