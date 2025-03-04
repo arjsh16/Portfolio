@@ -5,8 +5,8 @@ export default function Hero() {
     <section className="bg-gray-100 py-20">
       <div className="container mx-auto text-center">
         <Image
-          src="components\Portfolio_Pic.jpg"
-          alt="Your Name"
+          src="/components/Portfolio_Pic.jpg"
+          alt="Arjun Sharma"
           width={150}
           height={150}
           className="rounded-full mx-auto mb-4"
