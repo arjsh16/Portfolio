@@ -1,9 +1,9 @@
 import Image from "next/image"
 
 const projects = [
-  { id: 1, title: "Project 1", description: "Description of Project 1" },
-  { id: 2, title: "Project 2", description: "Description of Project 2" },
-  { id: 3, title: "Project 3", description: "Description of Project 3" },
+  { id: 1, title: "Amazon-Flipkart Discount Tracker", description: "A web scraper that tracks the discount % on amazon and dlipkart websites." },
+  { id: 2, title: "Dynamic Pathfinder", description: "Implemented dijkstras algorithm." },
+  { id: 3, title: "AI Chatbot", description: "a chatbot based of gemini api, tesorflow hub, pinecone and streamlit." },
 ]
 
 export default function Projects() {
