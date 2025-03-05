@@ -15,7 +15,7 @@ export default function Projects() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project) => (
             <div key={project.id} className="bg-white rounded-lg shadow-md overflow-hidden">
-              <Link href={`/projects/${project.github}`}>
+              <Link href={`${project.github}`}>
               <Image
                 src={`/placeholder.svg?height=200&width=300&text=${project.title}`}
                 alt={project.title}
