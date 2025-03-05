@@ -1,9 +1,10 @@
 import Image from "next/image"
+import Link from "next/link"
 
 const projects = [
-  { id: 1, title: "Amazon-Flipkart Discount Tracker", description: "A web scraper that tracks the discount percentage on Amazon and Flipkart." },
-  { id: 2, title: "Dynamic Pathfinder", description: "Implemented Dijkstra's algorithm, to optimize the searching of the shortest path in between two points." },
-  { id: 3, title: "AI Chatbot", description: "A Chatbot based of Gemini API, TensorFlow-Hub, Pinecone and Streamlit." },
+  { id: 1, title: "Amazon-Flipkart Discount Tracker", description: "A web scraper that tracks the discount percentage on Amazon and Flipkart.", github: "https://github.com/arjsh16/amazon_flipkart_discount_bot" },
+  { id: 2, title: "Dynamic Pathfinder", description: "Implemented Dijkstra's algorithm, to optimize the searching of the shortest path in between two points.", github: "https://github.com/arjsh16/Dynamic_Path_Finder" },
+  { id: 3, title: "AI Chatbot", description: "A Chatbot based of Gemini API, TensorFlow-Hub, Pinecone and Streamlit.", github: "https://github.com/arjsh16/Chatbot" },
 ]
 
 export default function Projects() {
@@ -14,6 +15,7 @@ export default function Projects() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project) => (
             <div key={project.id} className="bg-white rounded-lg shadow-md overflow-hidden">
+              <Link href={`/projects/${project.github}`}>
               <Image
                 src={`/placeholder.svg?height=200&width=300&text=${project.title}`}
                 alt={project.title}
@@ -21,6 +23,7 @@ export default function Projects() {
                 height={200}
                 className="w-full h-48 object-cover"
               />
+              </Link>
               <div className="p-4">
                 <h3 className="text-xl font-semibold mb-2">{project.title}</h3>
                 <p className="text-gray-600">{project.description}</p>
