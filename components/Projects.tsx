@@ -17,7 +17,7 @@ export default function Projects() {
             <div key={project.id} className="bg-white rounded-lg shadow-md overflow-hidden">
               <Link href={`${project.github}`}>
               <Image
-                src={`/placeholder.svg?height=200&width=300&text=${project.pic}`}
+                src={`${project.pic}`}
                 alt={project.title}
                 width={300}
                 height={200}
