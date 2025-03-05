@@ -15,10 +15,10 @@ export default function Projects() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project) => (
             <div key={project.id} className="bg-white rounded-lg shadow-md overflow-hidden">
-              <Link href={`${project.github}`}>
+              <Link href={project.github}>
               <Image
-                src={`${project.pic}`}
-                alt={project.title}
+                src={project.pic}
+                alt={project.pic}
                 width={300}
                 height={200}
                 className="w-full h-48 object-cover"
