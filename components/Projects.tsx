@@ -2,9 +2,9 @@ import Image from "next/image"
 import Link from "next/link"
 
 const projects = [
-  { id: 1, title: "Amazon-Flipkart Discount Tracker", description: "A web scraper that tracks the discount percentage on Amazon and Flipkart.", github: "https://github.com/arjsh16/amazon_flipkart_discount_bot" },
-  { id: 2, title: "Dynamic Pathfinder", description: "Implemented Dijkstra's algorithm, to optimize the searching of the shortest path in between two points.", github: "https://github.com/arjsh16/Dynamic_Path_Finder" },
-  { id: 3, title: "AI Chatbot", description: "A Chatbot based of Gemini API, TensorFlow-Hub, Pinecone and Streamlit.", github: "https://github.com/arjsh16/Chatbot" },
+  { id: 1, title: "Amazon-Flipkart Discount Tracker", description: "A web scraper that tracks the discount percentage on Amazon and Flipkart.", github: "https://github.com/arjsh16/amazon_flipkart_discount_bot", pic:"components/DiscountBot_Pic.png" },
+  { id: 2, title: "Dynamic Pathfinder", description: "Implemented Dijkstra's algorithm, to optimize the searching of the shortest path in between two points.", github: "https://github.com/arjsh16/Dynamic_Path_Finder", pic:"components/Dijkstra_Pic.png" },
+  { id: 3, title: "AI Chatbot", description: "A Chatbot based of Gemini API, TensorFlow-Hub, Pinecone and Streamlit.", github: "https://github.com/arjsh16/Chatbot", pic:"components/Chatbot_Pic.png" },
 ]
 
 export default function Projects() {
@@ -17,7 +17,7 @@ export default function Projects() {
             <div key={project.id} className="bg-white rounded-lg shadow-md overflow-hidden">
               <Link href={`${project.github}`}>
               <Image
-                src={`/placeholder.svg?height=200&width=300&text=${project.title}`}
+                src={`/placeholder.svg?height=200&width=300&text=${project.pic}`}
                 alt={project.title}
                 width={300}
                 height={200}
