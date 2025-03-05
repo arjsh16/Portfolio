@@ -1,8 +1,8 @@
 import Image from "next/image"
 import Link from "next/link"
-import DiscountBotPic from '/public/components/DiscountBot_Pic.png';
-import DijkstraPic from '/public/components/Dijkstra_Pic.png';
-import ChatBotPic from '/public/components/Chatbot_Pic.png';
+import DiscountBotPic from '/components/DiscountBot_Pic.png';
+import DijkstraPic from '/components/Dijkstra_Pic.png';
+import ChatBotPic from '/components/Chatbot_Pic.png';
 
 const projects = [
   { id: 1, title: "Amazon-Flipkart Discount Tracker", description: "A web scraper that tracks the discount percentage on Amazon and Flipkart.", github: "https://github.com/arjsh16/amazon_flipkart_discount_bot", pic: DiscountBotPic },
