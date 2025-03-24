@@ -6,7 +6,7 @@ import ChatBotPic from '/components/Chatbot_Pic.png';
 import AgentPic from '/components/Agent_Pic.png';
 
 const projects = [
-  { id: 1, title: "Smart Coding Assistant", description: "A Coding assistant with capabilities of gemini and stack overflow", github: "https://github.com/arjsh16/Smart_Coding_Assistant", pic: AgentPic},
+  { id: 1, title: "Smart Coding Assistant", description: "A scalable AI-powered coding assistant delivering high-relevancy code suggestions, complexity analysis, and optimizations for CP and interviews—backed by Google Cloud.", github: "https://github.com/arjsh16/Smart_Coding_Assistant", pic: AgentPic},
   { id: 2, title: "AI Chatbot", description: "A Chatbot based of Gemini API, TensorFlow-Hub, Pinecone and Streamlit.", github: "https://github.com/arjsh16/Chatbot", pic: ChatBotPic },
   { id: 3, title: "Dynamic Pathfinder", description: "Implemented Dijkstra's algorithm, to optimize the searching of the shortest path in between two points.", github: "https://github.com/arjsh16/Dynamic_Path_Finder", pic: DijkstraPic },
   { id: 4, title: "Amazon-Flipkart Discount Tracker", description: "A web scraper that tracks the discount percentage on Amazon and Flipkart.", github: "https://github.com/arjsh16/amazon_flipkart_discount_bot", pic: DiscountBotPic },
