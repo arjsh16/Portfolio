@@ -1,9 +1,9 @@
 import Image from "next/image"
 import Link from "next/link"
-import DiscountBotPic from '/DiscountBot_Pic.png';
-import DijkstraPic from '/Dijkstra_Pic.png';
-import ChatBotPic from '/Chatbot_Pic.png';
-import AgentPic from '/Agent_Pic.png';
+import DiscountBotPic from '/components/DiscountBot_Pic.png';
+import DijkstraPic from '/components/Dijkstra_Pic.png';
+import ChatBotPic from '/components/Chatbot_Pic.png';
+import AgentPic from '/components/Agent_Pic.png';
 
 const projects = [
   { id: 1, title: "Smart Coding Assistant", description: "A scalable AI-powered coding assistant delivering high-relevancy code suggestions, complexity analysis, and optimizations for CP and interviews—backed by Google Cloud.", github: "https://github.com/arjsh16/Smart_Coding_Assistant", pic: AgentPic},
