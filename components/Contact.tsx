@@ -9,6 +9,9 @@ emailjs.init('Fr5p1BxsBRpM3bvIj');
 export default function Contact() {
   const form = useRef<HTMLFormElement>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [name, setName] = useState('');
+  const [email, setEmail] = useState('');
+  const [message, setMessage] = useState('');
 
   const sendEmail = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -36,21 +39,48 @@ export default function Contact() {
         <form ref={form} onSubmit={sendEmail} className="max-w-md mx-auto">
           <div className="mb-4">
             <label htmlFor="name" className="block mb-2">
-              Your Name
+              Name
             </label>
-            <input type="text" id="name" name="name" className="w-full p-2 border rounded" required />
-          </div>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              className="w-full p-2 border rounded"
+              required
+              placeholder="Enter your full name"
+              value={name}
+              onChange={(e) => setName(e.target.value)}
+            />
+            </div>
           <div className="mb-4">
             <label htmlFor="email" className="block mb-2">
-              Your E-Mail(e.g. abc@xyz.com)
+              E-Mail
             </label>
-            <input type="email" id="email" name="email" className="w-full p-2 border rounded" required />
+            <input
+              type="email"
+              id="email"
+              name="email"
+              className="w-full p-2 border rounded"
+              required
+              placeholder="Enter your email address"
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+            />
           </div>
           <div className="mb-4">
             <label htmlFor="message" className="block mb-2">
               Message
             </label>
-            <textarea id="message" name="message" rows={4} className="w-full p-2 border rounded" required></textarea>
+            <textarea
+              id="message"
+              name="message"
+              rows={4}
+              className="w-full p-2 border rounded"
+              required
+              placeholder="Write your message here..."
+              value={message}
+              onChange={(e) => setMessage(e.target.value)}
+            ></textarea>
           </div>
           <button
             type="submit"
