@@ -35,7 +35,7 @@ export default function Contact() {
     <section id="contact" className="bg-gray-100 py-20">
       <Toaster position="top-right" />
       <div className="container mx-auto">
-        <h2 className="text-3xl font-bold mb-8 text-center">Send a message!</h2>
+        <h2 className="text-3xl font-bold mb-8 text-center">Lets build something together!!!</h2>
         <form ref={form} onSubmit={sendEmail} className="max-w-md mx-auto">
           <div className="mb-4">
             <label htmlFor="name" className="block mb-2">

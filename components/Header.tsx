@@ -9,14 +9,13 @@ export default function Header() {
         </Link>
         <ul className="flex space-x-4">
           <li>
-            <Link href="#projects">Projects</Link>
+            <Link href="#projects">Featured Projects</Link>
           </li>
           <li>
-            <Link href="#contact">Contact</Link>
+            <Link href="#contact">Let's Connect</Link>
           </li>
         </ul>
       </nav>
     </header>
   )
 }
-
