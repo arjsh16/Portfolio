@@ -14,8 +14,7 @@ export default function Hero() {
           width={150}
           height={150}
           className="rounded-full mx-auto mb-4"
-        /></a>
-        <a href='https://www.linkedin.com/in/arjun-sharma-284256286/'>
+        />
         <h1 className="text-4xl font-bold mb-4">Arjun Sharma</h1>
         <p className="text-xl mb-8">Second year student at PES University</p>
         </a>
