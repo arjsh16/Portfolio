@@ -47,7 +47,7 @@ export default function Contact() {
               name="name"
               className="w-full p-2 border rounded"
               required
-              placeholder="Enter your full name"
+              placeholder="Your Name"
               value={name}
               onChange={(e) => setName(e.target.value)}
             />
@@ -62,7 +62,7 @@ export default function Contact() {
               name="email"
               className="w-full p-2 border rounded"
               required
-              placeholder="Enter your email address"
+              placeholder="your@mail.com"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
             />
@@ -77,7 +77,7 @@ export default function Contact() {
               rows={4}
               className="w-full p-2 border rounded"
               required
-              placeholder="Write your message here..."
+              placeholder="Drop me a message!"
               value={message}
               onChange={(e) => setMessage(e.target.value)}
             ></textarea>
