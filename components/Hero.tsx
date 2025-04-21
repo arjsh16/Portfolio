@@ -6,7 +6,7 @@ export default function Hero() {
   return (
     <section className="bg-gray-100 py-20">
       <div className="container mx-auto text-center">
-        <Link href='https://www.linkedin.com/in/arjun-sharma-284256286/'>
+      <a href='https://www.linkedin.com/in/arjun-sharma-284256286/'>
         <Image
           src={portfolioPic}
           alt="Arjun Sharma"
@@ -14,9 +14,9 @@ export default function Hero() {
           height={150}
           className="rounded-full mx-auto mb-4"
         />
-        </Link>
         <h1 className="text-4xl font-bold mb-4">Arjun Sharma</h1>
         <p className="text-xl mb-8">Second year student at PES University</p>
+        </a>
         <a
           href="#contact"
           className="bg-blue-500 text-white px-6 py-2 rounded-full hover:bg-blue-600 transition-colors"
