@@ -32,17 +32,17 @@ export default function Contact() {
     <section id="contact" className="bg-gray-100 py-20">
       <Toaster position="top-right" />
       <div className="container mx-auto">
-        <h2 className="text-3xl font-bold mb-8 text-center">Get in Touch</h2>
+        <h2 className="text-3xl font-bold mb-8 text-center">Send a message!</h2>
         <form ref={form} onSubmit={sendEmail} className="max-w-md mx-auto">
           <div className="mb-4">
             <label htmlFor="name" className="block mb-2">
-              Name
+              Your Name
             </label>
             <input type="text" id="name" name="name" className="w-full p-2 border rounded" required />
           </div>
           <div className="mb-4">
             <label htmlFor="email" className="block mb-2">
-              E-Mail
+              Your E-Mail(e.g. abc@xyz.com)
             </label>
             <input type="email" id="email" name="email" className="w-full p-2 border rounded" required />
           </div>
