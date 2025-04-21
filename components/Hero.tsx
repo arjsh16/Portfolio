@@ -14,19 +14,18 @@ export default function Hero() {
           width={150}
           height={150}
           className="rounded-full mx-auto mb-4"
-        /></a>
-        <a href='https://www.linkedin.com/in/arjun-sharma-284256286/'
-        className="inline-block">
+        />
         <h1 className="text-4xl font-bold mb-4">Arjun Sharma</h1>
         <p className="text-xl mb-8">Second year student at PES University</p>
         </a>
-        
+        <div className="mt-4">
         <a
           href="#contact"
-          className="mt-4 inline-block bg-blue-500 text-white px-6 py-2 rounded-full hover:bg-blue-600 transition-colors"
+          className="bg-blue-500 text-white px-6 py-2 rounded-full hover:bg-blue-600 transition-all duration-300 ease-in-out shadow-md hover:shadow-xl transform hover:-translate-y-1 inline-block"
         >
         Get in touch
         </a>
+        </div>
       </div>
     </section>
   )
