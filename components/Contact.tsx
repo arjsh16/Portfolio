@@ -62,7 +62,7 @@ export default function Contact() {
               name="email"
               className="w-full p-2 border rounded"
               required
-              placeholder="your@mail.com"
+              placeholder="YourMail@whatever.com"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
             />
