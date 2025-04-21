@@ -26,7 +26,7 @@ export default function Projects() {
                 alt={project.title}
                 width={300}
                 height={200}
-                className="w-full h-48 object-contain"
+                className="w-full h-48 object-contain hover: transition-all duration-300 ease-in-out shadow-md hover:shadow-xl transform hover:-translate-y-1 inline-block"
               />
               </Link>
               <div className="p-4">
