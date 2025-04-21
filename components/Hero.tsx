@@ -13,10 +13,10 @@ export default function Hero() {
           alt="Arjun Sharma"
           width={150}
           height={150}
-          className="rounded-full mx-auto mb-4 hover:shadow-xl transform hover:-translate-y-1 inline-block"
+          className="rounded-full mx-auto mb-4 hover:shadow-xl transform hover:duration-300 ease-in-out -translate-y-1 inline-block"
         />
-        <h1 className="text-4xl font-bold mb-4 hover:shadow-xl transform hover:-translate-y-1 inline-block">Arjun Sharma</h1>
-        <p className="text-xl mb-8 hover:shadow-xl transform hover:-translate-y-1 inline-block">Second year student at PES University</p>
+        <h1 className="text-4xl font-bold mb-4 hover:duration-300 ease-in-out shadow-xl transform hover:-translate-y-1 inline-block">Arjun Sharma</h1>
+        <p className="text-xl mb-8 hover:duration-300 ease-in-out shadow-xl transform hover:-translate-y-1 inline-block">Second year student at PES University</p>
         </a>
         <div className="mt-4">
         <a
