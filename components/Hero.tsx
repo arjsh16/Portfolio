@@ -14,10 +14,15 @@ export default function Hero() {
           width={150}
           height={150}
           className="rounded-full mx-auto mb-4 hover: transition-all duration-300 ease-in-out shadow-md hover:shadow-xl transform hover:-translate-y-1 inline-block"
-        />
-        <h1 className="text-4xl font-bold mb-4 hover: transition-all duration-300 ease-in-out shadow-md hover:shadow-xl transform hover:-translate-y-1 inline-block">Arjun Sharma</h1>
-        <p className="text-xl mb-8 hover: transition-all duration-300 ease-in-out shadow-md hover:shadow-xl transform hover:-translate-y-1 inline-block">Second year student at PES University</p>
-        </a>
+        /></a>
+        <div className="mt-4">
+        <a href='https://www.linkedin.com/in/arjun-sharma-284256286/'
+        className="inline-block">
+        <h1 className="text-4xl font-bold mb-4 hover: transition-all duration-300 ease-in-out shadow-md hover:shadow-xl transform hover:-translate-y-1 inline-block">Arjun Sharma</h1></a>
+        <div className="mt-4">
+        <a href='https://www.linkedin.com/in/arjun-sharma-284256286/'
+        className="inline-block">
+        <p className="text-xl mb-8 hover: transition-all duration-300 ease-in-out shadow-md hover:shadow-xl transform hover:-translate-y-1 inline-block">Second year student at PES University</p></a>
         <div className="mt-4">
         <a
           href="#contact"
@@ -25,6 +30,8 @@ export default function Hero() {
         >
         Get in touch
         </a>
+        </div>
+        </div>
         </div>
       </div>
     </section>
