@@ -87,7 +87,7 @@ export default function Contact() {
             disabled={isSubmitting}
             className={`
               bg-blue-500 text-white px-6 py-2 rounded-full 
-              hover:bg-blue-600 transition-colors transition-all duration-300 ease-in-out shadow-md hover:shadow-xl transform hover:-translate-y-1 inline-block
+              hover:bg-blue-600 transition-colors transition-transform duration-300 ease-in-out shadow-md hover:shadow-xl transform hover:-translate-y-1 inline-block
               ${isSubmitting ? 'opacity-50 cursor-not-allowed' : ''}
             `}
           >
