@@ -6,7 +6,8 @@ export default function Hero() {
   return (
     <section className="bg-gray-100 py-20">
       <div className="container mx-auto text-center">
-        <a href='https://www.linkedin.com/in/arjun-sharma-284256286/'>
+        <a href='https://www.linkedin.com/in/arjun-sharma-284256286/'
+        className="inline-block">
         <Image
           src={portfolioPic}
           alt="Arjun Sharma"
