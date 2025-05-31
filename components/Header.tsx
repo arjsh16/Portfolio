@@ -7,7 +7,7 @@ export default function Header() {
         <Link href="https://github.com/arjsh16" className="text-xl font-bold">
           Arjun Sharma
         </Link>
-        <ul className="flex space-x-4 hover:grey-700">
+        <ul className="flex space-x-4 hover:grey-700 p-2">
           <li>
             <Link href="#projects">Featured Projects</Link>
           </li>
