@@ -9,7 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@framer-motion": "^10.12.16",
+    "framer-motion": "^10.12.16",
     "@emailjs/browser": "^4.4.1",
     "@hookform/resolvers": "^3.9.1",
     "@radix-ui/react-accordion": "^1.2.2",
