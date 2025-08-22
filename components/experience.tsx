@@ -38,7 +38,7 @@ export default function Projects() {
         <h2 className="text-3xl font-bold mb-8 text-center">Industry Experience</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {internships.map((project) => (
-            <Link href="#">
+            <Link href="#projects" key={project.id}>
             <div key={project.id} className="bg-white rounded-lg shadow-md overflow-hidden hover: transition-all duration-300 ease-in-out shadow-md hover:shadow-xl transform hover:-translate-y-1 inline-block">
               <Image
                 src={project.pic}
@@ -49,7 +49,7 @@ export default function Projects() {
               />
               <div className="p-4">
                 <h3 className="text-xl font-semibold mb-2">{project.title}</h3>
-                <h6 className="text-xl font-semibold mb-2 text-gray-500">{project.company} @ {project.location} during {project.duration}</h6>
+                <h6 className="font-semibold mb-2 text-gray-500">{project.company}, {project.location} during {project.duration}</h6>
                 <p className="text-gray-600">{project.description}</p>
               </div>
             </div>
