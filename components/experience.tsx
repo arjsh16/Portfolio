@@ -1,8 +1,3 @@
-import Image from "next/image"
-import Link from "next/link"
-import att_logo from '/components/AT&T_logo.png';
-import cie_logo from '/components/cie_logo.png';
-
 /*
 import from '/components/';
   { id: ,
@@ -14,6 +9,11 @@ import from '/components/';
     duration: ""
   }
 */ 
+import Image from "next/image"
+import Link from "next/link"
+import att_logo from '/components/AT&T_logo.png';
+import cie_logo from '/components/cie_logo.png';
+
 const internships = [
   { id: 1,
     company: "AT&T Global Network Services India Private Ltd",
@@ -31,28 +31,36 @@ const internships = [
     duration: "2nd June 2025 - Present" },
 ]
 
-export default function Projects() {
+export default function Experience() {
   return (
-    <section id="projects" className="py-20">
+    <section id="experience" className="py-20 bg-gray-50 dark:bg-gray-900 transition-colors duration-300">
       <div className="container mx-auto">
-        <h2 className="text-3xl font-bold mb-8 text-center">Industry Experience</h2>
+        <h2 className="text-3xl font-bold mb-8 text-center text-gray-900 dark:text-gray-300">
+          Industry Experience
+        </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {internships.map((project) => (
-            <Link href="#projects" key={project.id}>
-            <div key={project.id} className="bg-white rounded-lg shadow-md overflow-hidden hover: transition-all duration-300 ease-in-out shadow-md hover:shadow-xl transform hover:-translate-y-1 inline-block">
-              <Image
-                src={project.pic}
-                alt= {project.company}
-                width={300}
-                height={200}
-                className="w-full h-48 object-contain"
-              />
-              <div className="p-4">
-                <h3 className="text-xl font-semibold mb-2">{project.title}</h3>
-                <h4 className="text-gray-750">{project.company}, {project.location} during {project.duration}</h4>
-                <p className="text-gray-500 text-small">{project.description}</p>
+            <Link href="#experience" key={project.id}>
+              <div className="bg-white dark:bg-gray-800 dark:text-gray-300 rounded-lg shadow-md overflow-hidden hover:transition-all duration-300 ease-in-out shadow-md hover:shadow-xl transform hover:-translate-y-1 inline-block">
+                <Image
+                  src={project.pic}
+                  alt={project.company}
+                  width={300}
+                  height={200}
+                  className="w-full h-48 object-contain"
+                />
+                <div className="p-4">
+                  <h3 className="text-xl font-semibold mb-2 text-gray-900 dark:text-gray-100">
+                    {project.title}
+                  </h3>
+                  <h4 className="text-gray-700 dark:text-gray-300 text-sm mb-2">
+                    {project.company}, {project.location} during {project.duration}
+                  </h4>
+                  <p className="text-gray-600 dark:text-gray-400 text-sm">
+                    {project.description}
+                  </p>
+                </div>
               </div>
-            </div>
             </Link>
           ))}
         </div>
@@ -60,4 +68,3 @@ export default function Projects() {
     </section>
   )
 }
-

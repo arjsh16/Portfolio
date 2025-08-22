@@ -1,10 +1,11 @@
-
+// app/layout.tsx
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
+import AnimatedLayout from "@/components/AnimatedLayout"
 
 export const metadata = {
-  title: "Portfolio",
-  description: "My portfolio website",
+  title: "Arjun Sharma Portfolio",
+  description: "Personal portfolio of Arjun Sharma, can be used to contact me.",
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -12,7 +13,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" suppressHydrationWarning>
       <body>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
-          {children}
+          <AnimatedLayout>{children}</AnimatedLayout>
         </ThemeProvider>
       </body>
     </html>
