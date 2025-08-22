@@ -49,8 +49,8 @@ export default function Projects() {
               />
               <div className="p-4">
                 <h3 className="text-xl font-semibold mb-2">{project.title}</h3>
-                <h4 className="text-gray-800">{project.company}, {project.location} during {project.duration}</h4>
-                <p className="text-gray-600">{project.description}</p>
+                <h4 className="text-gray-750">{project.company}, {project.location} during {project.duration}</h4>
+                <p className="text-gray-500 text-small">{project.description}</p>
               </div>
             </div>
             </Link>
