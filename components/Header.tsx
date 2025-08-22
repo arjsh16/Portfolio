@@ -1,5 +1,4 @@
 import Link from "next/link"
-"use client"
 import { useTheme } from "next-themes"
 const { theme, setTheme } = useTheme()
 export default function Header() {
