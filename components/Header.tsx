@@ -1,5 +1,7 @@
 import Link from "next/link"
-
+"use client"
+import { useTheme } from "next-themes"
+const { theme, setTheme } = useTheme()
 export default function Header() {
   return (
     <header className="bg-gray-800 text-white p-4">
@@ -7,7 +9,15 @@ export default function Header() {
         <Link href="https://github.com/arjsh16" className="text-xl font-bold">
           Arjun Sharma
         </Link>
-        <ul className="flex space-x-4 hover:grey-700 p-2 rounded-lg">
+        <ul>
+          <li>
+            <button onClick={() => setTheme(theme === "dark" ? "light" : "dark")}className="p-2 rounded text-lg">
+              {theme === "dark" ? "☀️" : "🌙"}
+            </button>
+          </li>
+          <li>
+            <Link href="#dark-mode"></Link>
+          </li>
           <li>
             <Link href="#projects">Featured Projects</Link>
           </li>
