@@ -4,7 +4,7 @@ import portfolioPic from "/components/Portfolio_Pic.jpg";
 
 export default function Hero() {
   return (
-    <section className="bg-gray-100 dark:bg-gray-900 py-20">
+    <section className="bg-gray-100 dark:bg-black py-20">
       <div className="container mx-auto text-center">
         <a
           className="inline-block"
@@ -21,7 +21,7 @@ export default function Hero() {
           <a
             className="inline-block"
           >
-            <h1 className="text-4xl mb-4 inline-block text-gray-900 dark:text-gray-300">
+            <h1 className="text-3xl mb-4 inline-block text-gray-900 dark:text-gray-300">
               Third year Engineering Student
             </h1>
           </a>

@@ -16,7 +16,7 @@ export default function Projects() {
   return (
     <section
       id="projects"
-      className="py-20 bg-gray-100 dark:bg-gray-900 transition-colors duration-300"
+      className="py-20 bg-gray-100 dark:bg-black transition-colors duration-300"
     >
       <div className="container mx-auto">
         <h2 className="text-3xl font-bold mb-8 text-center text-gray-900 dark:text-gray-300">
@@ -28,8 +28,9 @@ export default function Projects() {
           {projects.map((project) => (
             <Link href={project.github} key={project.id}>
               <div
-                className="max-w-sm bg-white dark:bg-gray-800 dark:text-gray-300 rounded-lg shadow-md 
-                           overflow-hidden transition-all duration-300 ease-in-out 
+                className="w-80 h-[26rem] flex flex-col bg-white dark:bg-gray-950 dark:text-gray-300 
+                           rounded-lg shadow-md overflow-hidden 
+                           transition-all duration-300 ease-in-out 
                            hover:shadow-xl transform hover:-translate-y-1"
               >
                 <Image
@@ -39,11 +40,11 @@ export default function Projects() {
                   height={250}
                   className="w-full h-56 object-contain"
                 />
-                <div className="p-4">
+                <div className="flex flex-col flex-grow p-4">
                   <h3 className="text-xl font-semibold mb-2 text-gray-900 dark:text-gray-100">
                     {project.title}
                   </h3>
-                  <p className="text-gray-600 dark:text-gray-400 text-sm">
+                  <p className="text-gray-600 dark:text-gray-400 text-sm flex-grow">
                     {project.description}
                   </p>
                 </div>
