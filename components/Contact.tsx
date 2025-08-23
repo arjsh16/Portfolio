@@ -43,7 +43,7 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="dark:bg-gray-900 py-20 transition-colors duration-300"
+      className="bg-gray-100 dark:bg-gray-900 py-20 transition-colors duration-300"
     >
       <Toaster position="top-right" />
       <div className="container mx-auto">

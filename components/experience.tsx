@@ -33,7 +33,7 @@ const internships = [
 
 export default function Experience() {
   return (
-    <section id="experience" className="py-20 bg-gray-50 dark:bg-gray-900 transition-colors duration-300">
+    <section id="experience" className="py-20 bg-gray-100 dark:bg-gray-900 transition-colors duration-300">
       <div className="container mx-auto">
         <h2 className="text-3xl font-bold mb-8 text-center text-gray-900 dark:text-gray-300">
           Industry Experience

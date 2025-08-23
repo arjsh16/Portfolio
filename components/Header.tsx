@@ -7,7 +7,7 @@ export default function Header() {
   const { theme, setTheme } = useTheme()
 
   return (
-    <header className="bg-gray-800 text-white dark:bg-gray-999 dark:text-gray-300 transition-colors duration-300 p-4">
+    <header className="bg-gray-800 text-gray-100 dark:bg-gradient-to-b dark:from-gray-950 dark:to-gray-900 dark:text-gray-300 transition-colors duration-300 p-6">
       <nav className="container mx-auto flex justify-between items-center">
         <Link href="https://github.com/arjsh16" className="text-xl font-bold hover:underline">
           Arjun Sharma
