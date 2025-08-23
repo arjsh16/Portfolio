@@ -14,21 +14,30 @@ const projects = [
 
 export default function Projects() {
   return (
-    <section id="projects" className="py-20 bg-gray-100 dark:bg-gray-900 transition-colors duration-300">
+    <section
+      id="projects"
+      className="py-20 bg-gray-100 dark:bg-gray-900 transition-colors duration-300"
+    >
       <div className="container mx-auto">
         <h2 className="text-3xl font-bold mb-8 text-center text-gray-900 dark:text-gray-300">
-          Explore my Projects!
+          EXPLORE MY PROJECTS!
         </h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        {/* Flexbox Centered Cards */}
+        <div className="flex flex-wrap justify-center gap-8">
           {projects.map((project) => (
             <Link href={project.github} key={project.id}>
-              <div className="bg-white dark:bg-gray-800 dark:text-gray-300 rounded-lg shadow-md overflow-hidden hover:transition-all duration-300 ease-in-out shadow-md hover:shadow-xl transform hover:-translate-y-1 inline-block">
+              <div
+                className="max-w-sm bg-white dark:bg-gray-800 dark:text-gray-300 rounded-lg shadow-md 
+                           overflow-hidden transition-all duration-300 ease-in-out 
+                           hover:shadow-xl transform hover:-translate-y-1"
+              >
                 <Image
                   src={project.pic}
                   alt={project.title}
-                  width={300}
-                  height={200}
-                  className="w-full h-48 object-contain"
+                  width={400}
+                  height={250}
+                  className="w-full h-56 object-contain"
                 />
                 <div className="p-4">
                   <h3 className="text-xl font-semibold mb-2 text-gray-900 dark:text-gray-100">

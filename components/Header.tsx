@@ -8,11 +8,10 @@ export default function Header() {
 
   return (
     <header className="bg-gray-800 text-gray-100 dark:bg-gradient-to-b dark:from-gray-950 dark:to-gray-900 dark:text-gray-300 transition-colors duration-300 p-6">
-      <nav className="container mx-auto flex justify-between items-center">
-        <Link href="https://github.com/arjsh16" className="text-xl font-bold hover:underline">
-          Arjun Sharma
-        </Link>
-        <ul className="flex items-center gap-6">
+      <nav className="container mx-auto relative flex flex-col md:flex-row md:justify-end md:items-center">
+        
+        {/* Nav Items */}
+        <ul className="flex justify-center md:justify-end items-center gap-6 mb-4 md:mb-0">
           <li>
             <button
               onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
@@ -32,6 +31,13 @@ export default function Header() {
             </Link>
           </li>
         </ul>
+
+        {/* Name */}
+        <div className="text-center md:absolute md:left-1/2 md:-translate-x-1/2">
+          <Link href="#" className="text-4xl">
+            Arjun Sharma
+          </Link>
+        </div>
       </nav>
     </header>
   )

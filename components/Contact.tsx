@@ -48,7 +48,7 @@ export default function Contact() {
       <Toaster position="top-right" />
       <div className="container mx-auto">
         <h2 className="text-3xl font-bold mb-8 text-center text-gray-900 dark:text-gray-300">
-          Lets build something together!!!
+          LETS BUILD SOMETHING TOGETHER!!!
         </h2>
         <form ref={form} onSubmit={sendEmail} className="max-w-md mx-auto">
           <div className="mb-4">
