@@ -45,7 +45,7 @@ export default function Hero() {
             </div>
             <div className="mt-4 flex gap-3 justify-center">
               <a
-                href="https://www.linkedin.com/in/arjun-sharma-284256286/"
+                href="https://www.linkedin.com/in/arjunnn-sharmaa/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-blue-500 dark:bg-yellow-400 text-white dark:text-black px-6 py-2 rounded-full 
