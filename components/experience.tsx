@@ -22,7 +22,7 @@ const internships = [
     location:"Bengaluru,Karnataka",
     description: "Researched and analyzed SD-WAN adoption and AT&T’s deployment strategy, recommending SASE and business composability frameworks to improve enterprise network scalability, security, and agility.",
     pic: att_logo,
-    duration: "3rd June 2025 - 31st July 2025",
+    duration: "4th August 2025 - 30th September 2025",
     link: "https://drive.google.com/file/d/1BxnsJI1sD5hnhTfxxUHO9AOx4R5mSoD1/view?usp=sharing"},
   { id: 2,
     company: "Centre of Innovation and Entrepreneurship, PES University",
@@ -30,7 +30,7 @@ const internships = [
     location:"Bengaluru,Karnataka",
     description: "Built a production-ready AI assistant (RAG + LLMs) with FAISS, Qdrant, FastAPI, and Kafka — enabling real-time semantic search and reliable query answering.",
     pic: cie_logo,
-    duration: "2nd June 2025 - Present",
+    duration: "2nd June 2025 - 31st July 2025",
     link: "https://github.com/CIE-RAG/CIE_RAG"},
 ]
 
