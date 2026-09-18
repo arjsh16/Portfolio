@@ -1,55 +1,107 @@
+"use client"
+
 import Image from "next/image"
 import Link from "next/link"
-import DiscountBotPic from '/components/DiscountBot_Pic.png';
-import DijkstraPic from '/components/Dijkstra_Pic.png';
-import ChatBotPic from '/components/Chatbot_Pic.png';
-import AgentPic from '/components/Agent_Pic.png';
+import PremisePic from "/components/photos/project_photos/Premise_Pic.jpeg"
+import AgentPic from "/components/photos/project_photos/Agent_Pic.png"
+import DiscountBotPic from "/components/photos/project_photos/DiscountBot_Pic.png"
+import DijkstraPic from "/components/photos/project_photos/Dijkstra_Pic.png"
+import ChatBotPic from "/components/photos/project_photos/Chatbot_Pic.png"
 
 const projects = [
-  { id: 1, title: "Smart Coding Assistant", description: "A scalable AI-powered coding assistant delivering high-relevancy code suggestions, complexity analysis, and optimizations for CP and interviews—backed by Google Cloud.", github: "https://github.com/arjsh16/Smart_Coding_Assistant", pic: AgentPic},
-  { id: 2, title: "AI Chatbot", description: "A Chatbot based of Gemini API, TensorFlow-Hub, Pinecone and Streamlit.", github: "https://github.com/arjsh16/Chatbot", pic: ChatBotPic },
-  { id: 3, title: "Dynamic Pathfinder", description: "Implemented Dijkstra's algorithm, to optimize the searching of the shortest path in between two points.", github: "https://github.com/arjsh16/Dynamic_Path_Finder", pic: DijkstraPic },
-  { id: 4, title: "Amazon-Flipkart Discount Tracker", description: "A web scraper that tracks the discount percentage on Amazon and Flipkart.", github: "https://github.com/arjsh16/amazon_flipkart_discount_bot", pic: DiscountBotPic },
+  {
+    id: 1,
+    title: "PREMISE",
+    description:
+      "Diagnosed positional memorization in protein fitness predictors using ProteinGym's CV schemes (Random, Modulo, Contiguous). Built a structural feature extraction pipeline (PDB + DSSP); per-residue ESM-2 embeddings improved Spearman rho by up to +0.158 on positional-extrapolation splits vs. mean-pool baseline. Technologies: Python, ESM-2 (650M), ProteinGym, DSSP, PyTorch, scikit-learn.",
+    github: "https://github.com/protdiag/premise",
+    pic: PremisePic,
+  },
+  {
+    id: 2,
+    title: "Smart Coding Assistant",
+    description:
+      "AI coding assistant combining Google Gemini with Stack Overflow retrieval (TF-IDF + cosine similarity), improving generation accuracy by 15%. Added complexity analysis and optimization suggestions on a FastAPI backend, containerized with Docker and deployed on Google Cloud. Technologies: Python, Streamlit, Google Generative AI, StackExchange API, TF-IDF, Cosine Similarity, FastAPI, Docker, Google Cloud.",
+    github: "https://github.com/arjsh16/Smart_Coding_Assistant",
+    pic: AgentPic,
+  },
+  {
+    id: 3,
+    title: "AI Chatbot",
+    description: "A chatbot built on the Gemini API, TensorFlow-Hub, Pinecone, and Streamlit.",
+    github: "https://github.com/arjsh16/Chatbot",
+    pic: ChatBotPic,
+  },
+  {
+    id: 4,
+    title: "Dynamic Pathfinder",
+    description: "Implemented Dijkstra's algorithm to optimize shortest-path search between two points.",
+    github: "https://github.com/arjsh16/Dynamic_Path_Finder",
+    pic: DijkstraPic,
+  },
+  {
+    id: 5,
+    title: "Amazon-Flipkart Discount Tracker",
+    description: "A web scraper that tracks discount percentage on Amazon and Flipkart.",
+    github: "https://github.com/arjsh16/amazon_flipkart_discount_bot",
+    pic: DiscountBotPic,
+  },
 ]
+
+// Duplicate the list so the marquee track can loop seamlessly.
+const track = [...projects, ...projects]
+
+function ProjectCard({ project }: { project: (typeof projects)[number] }) {
+  return (
+    <Link
+      href={project.github}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="w-[21rem] shrink-0"
+    >
+      <div className="soft-card flex h-[27rem] flex-col overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_45px_rgba(15,23,42,0.1)]">
+        <div className="border-b border-slate-200 bg-slate-50 p-3 dark:border-slate-800 dark:bg-slate-900/70">
+          <div className="overflow-hidden rounded-xl bg-white dark:bg-slate-950">
+            <Image
+              src={project.pic}
+              alt={project.title}
+              width={1200}
+              height={800}
+              className="aspect-[16/10] w-full rounded-xl object-contain"
+            />
+          </div>
+        </div>
+
+        <div className="flex flex-grow flex-col p-5">
+          <h3 className="mb-2 text-xl font-semibold text-slate-900 dark:text-slate-100">
+            {project.title}
+          </h3>
+          <p className="flex-grow text-sm leading-6 text-slate-600 dark:text-slate-300">
+            {project.description}
+          </p>
+        </div>
+      </div>
+    </Link>
+  )
+}
 
 export default function Projects() {
   return (
-    <section
-      id="projects"
-      className="py-20 bg-gray-100 dark:bg-black transition-colors duration-300"
-    >
-      <div className="container mx-auto">
-        <h2 className="text-3xl font-bold mb-8 text-center text-gray-900 dark:text-gray-300">
-          EXPLORE MY PROJECTS!
-        </h2>
+    <section id="projects" className="section-shell">
+      <div className="section-inner">
+        <div className="mx-auto max-w-3xl text-center">
+          <p className="section-kicker">Selected work</p>
+          <h2 className="section-heading">Projects</h2>
+        </div>
+      </div>
 
-        {/* Flexbox Centered Cards */}
-        <div className="flex flex-wrap justify-center gap-8">
-          {projects.map((project) => (
-            <Link href={project.github} key={project.id}>
-              <div
-                className="w-80 h-[26rem] flex flex-col bg-white dark:bg-gray-950 dark:text-gray-300 
-                           rounded-lg shadow-md overflow-hidden 
-                           transition-all duration-300 ease-in-out 
-                           hover:shadow-xl transform hover:-translate-y-1"
-              >
-                <Image
-                  src={project.pic}
-                  alt={project.title}
-                  width={400}
-                  height={250}
-                  className="w-full h-56 object-contain"
-                />
-                <div className="flex flex-col flex-grow p-4">
-                  <h3 className="text-xl font-semibold mb-2 text-gray-900 dark:text-gray-100">
-                    {project.title}
-                  </h3>
-                  <p className="text-gray-600 dark:text-gray-400 text-sm flex-grow">
-                    {project.description}
-                  </p>
-                </div>
-              </div>
-            </Link>
+      <div className="group relative mt-12 overflow-hidden">
+        <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-16 bg-gradient-to-r from-slate-100 to-transparent dark:from-slate-950" />
+        <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-16 bg-gradient-to-l from-slate-100 to-transparent dark:from-slate-950" />
+
+        <div className="flex w-max animate-marquee gap-6 px-4 group-hover:[animation-play-state:paused]">
+          {track.map((project, i) => (
+            <ProjectCard project={project} key={`${project.id}-${i}`} />
           ))}
         </div>
       </div>
