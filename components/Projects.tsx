@@ -2,11 +2,11 @@
 
 import Image from "next/image"
 import Link from "next/link"
-import PremisePic from "/components/photos/project_photos/Premise_Pic.jpeg"
-import AgentPic from "/components/photos/project_photos/Agent_Pic.png"
-import DiscountBotPic from "/components/photos/project_photos/DiscountBot_Pic.png"
-import DijkstraPic from "/components/photos/project_photos/Dijkstra_Pic.png"
-import ChatBotPic from "/components/photos/project_photos/Chatbot_Pic.png"
+import PremisePic from "@/components/photos/project_photos/Premise_Pic.jpeg"
+import AgentPic from "@/components/photos/project_photos/Agent_Pic.png"
+import DiscountBotPic from "@/components/photos/project_photos/DiscountBot_Pic.png"
+import DijkstraPic from "@/components/photos/project_photos/Dijkstra_Pic.png"
+import ChatBotPic from "@/components/photos/project_photos/Chatbot_Pic.png"
 
 const projects = [
   {

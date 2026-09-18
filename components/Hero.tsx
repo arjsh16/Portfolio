@@ -3,7 +3,7 @@
 import Image from "next/image"
 import { motion } from "framer-motion"
 import { FaLinkedin, FaGithub } from "react-icons/fa"
-import portfolioPic from "/components/photos/main_photo/Portfolio_Pic.jpg"
+import portfolioPic from "@/components/photos/main_photo/Portfolio_Pic.jpg"
 
 const container = {
   hidden: { opacity: 0 },

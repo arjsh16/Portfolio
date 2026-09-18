@@ -3,9 +3,9 @@
 import Image from "next/image"
 import Link from "next/link"
 import { motion } from "framer-motion"
-import att_logo from "/components/photos/internship_logo/AT&T_logo.jpg"
-import cie_logo from "/components/photos/internship_logo/cie_logo.png"
-import cadence_logo from "/components/photos/internship_logo/cadence_logo.png"
+import att_logo from "@/components/photos/internship_logo/AT&T_logo.jpg"
+import cie_logo from "@/components/photos/internship_logo/cie_logo.png"
+import cadence_logo from "@/components/photos/internship_logo/cadence_Logo.png"
 
 const experiences = [
   {
