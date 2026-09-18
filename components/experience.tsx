@@ -17,7 +17,7 @@ const experiences = [
       "Automated Jasper Sequential Equivalence Checking via a terminal-based agent, cutting a 2-hour manual workflow to 10 minutes. Built an end-to-end Python benchmarking pipeline for Jasper formal verification, reducing runtime effort from 60 to 10 minutes per run. Developed a FastAPI job-queuing service for a shared Jasper license, removing manual scheduling coordination across engineers. Authored a Rapid Adoption Kit for the Jasper AI Agent (v2026.06), covering setup, JedAI integration, and AI-assisted verification workflows.",
     pic: cadence_logo,
     duration: "June 2026 - July 2026",
-    link: undefined,
+    link: "https://drive.google.com/file/d/1fdfolK8L72kvSOdcxufhfEcoLrps1Wat/view?usp=sharing",
   },
   {
     id: 2,

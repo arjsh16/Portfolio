@@ -76,9 +76,11 @@ function ProjectCard({ project }: { project: (typeof projects)[number] }) {
           <h3 className="mb-2 text-xl font-semibold text-slate-900 dark:text-slate-100">
             {project.title}
           </h3>
-          <p className="flex-grow text-sm leading-6 text-slate-600 dark:text-slate-300">
-            {project.description}
-          </p>
+          <div className="mt-1 min-h-0 flex-1 overflow-y-auto pr-2">
+            <p className="text-sm leading-6 text-slate-600 dark:text-slate-300">
+              {project.description}
+            </p>
+          </div>
         </div>
       </div>
     </Link>
