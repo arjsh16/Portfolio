@@ -72,7 +72,7 @@ function ProjectCard({ project }: { project: (typeof projects)[number] }) {
           </div>
         </div>
 
-        <div className="flex flex-grow flex-col p-5">
+        <div className="flex min-h-0 flex-grow flex-col p-5">
           <h3 className="mb-2 text-xl font-semibold text-slate-900 dark:text-slate-100">
             {project.title}
           </h3>
