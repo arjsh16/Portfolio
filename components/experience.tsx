@@ -27,7 +27,7 @@ const experiences = [
     description:
       "Quantified SD-WAN market growth ($8.3B by 2024 at 53.1% CAGR, 60%+ enterprise adoption) from four industry reports. Profiled AT&T deployment case studies across a 1,100-site retail bank and a 400+-site airline migration. Mapped cloud security architectures (ZTNA, CASB, SWG, FWaaS) to deployment scenarios and benchmarked AT&T's SD-WAN portfolio against the Gartner Magic Quadrant.",
     pic: att_logo,
-    duration: "June 2025 - July 2025 · Part-time",
+    duration: "June 2025 - July 2025",
     link: "https://drive.google.com/file/d/1BxnsJI1sD5hnhTfxxUHO9AOx4R5mSoD1/view?usp=sharing",
   },
   {
