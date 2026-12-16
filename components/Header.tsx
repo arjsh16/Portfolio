@@ -3,13 +3,7 @@
 import { useEffect, useState } from "react"
 import Link from "next/link"
 import { useTheme } from "next-themes"
-import { Raleway } from "next/font/google"
 import { motion } from "framer-motion"
-
-const raleway = Raleway({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-})
 
 const navLinks = [
   { href: "/skills", label: "Skills" },
@@ -50,7 +44,7 @@ export default function Header() {
     >
       <nav className="section-inner relative flex flex-col items-center justify-center gap-3 py-4 md:flex-row md:justify-between md:py-5">
         <div className="text-center md:text-left">
-          <Link href="/" className={`text-xl tracking-[0.2em] md:text-2xl ${raleway.className}`}>
+          <Link href="/" className="text-xl tracking-[0.2em] md:text-2xl">
             ARJUN SHARMA
           </Link>
         </div>
